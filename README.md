@@ -273,7 +273,7 @@
 | [**Laravel Github Client**](https://github.com/jeffersongoncalves/laravel-github-client) | `v1.2.0` | 2.3K | ⭐ 1 |
 | [**Laravel Github Contributions**](https://github.com/jeffersongoncalves/laravel-github-contributions) | `v1.1.1` | 2.3K | ⭐ 1 |
 | [**Laravel Github Readme**](https://github.com/jeffersongoncalves/laravel-github-readme) | `v2.1.4` | 2.3K | ⭐ 1 |
-| [**Laravel Github Stats**](https://github.com/jeffersongoncalves/laravel-github-stats) | `v1.6.0` | 249 | ⭐ 3 |
+| [**Laravel Github Stats**](https://github.com/jeffersongoncalves/laravel-github-stats) | `v1.6.0` | 251 | ⭐ 3 |
 | [**Laravel Livestorm**](https://github.com/jeffersongoncalves/laravel-livestorm) | `1.0.0` | 2 | ⭐ 1 |
 | [**Laravel npm Readme**](https://github.com/jeffersongoncalves/laravel-npm-readme) | `v1.0.1` | 2.2K | ⭐ 1 |
 | [**Laravel SavvyCal**](https://github.com/jeffersongoncalves/laravel-savvycal) | `1.0.0` | 1 | ⭐ 1 |
