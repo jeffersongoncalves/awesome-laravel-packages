@@ -200,7 +200,7 @@
 | [**Laravel Admin**](https://github.com/jeffersongoncalves/laravel-admin) | `1.0.2` | 9.7K | ⭐ 1 |
 | [**Laravel Html Sanitizer**](https://github.com/jeffersongoncalves/laravel-html-sanitizer) | `v1.3.0` | 2.3K | ⭐ 1 |
 | [**Laravel IP Reputation**](https://github.com/jeffersongoncalves/laravel-ip-reputation) | `1.2.0` | 377 | ⭐ 1 |
-| [**Laravel OIDC**](https://github.com/jeffersongoncalves/laravel-oidc) | `v1.3.1` | 2.3K | ⭐ 3 |
+| [**Laravel OIDC**](https://github.com/jeffersongoncalves/laravel-oidc) | `v1.3.1` | 2.4K | ⭐ 3 |
 | [**Laravel SAML2**](https://github.com/jeffersongoncalves/laravel-saml2) | `v1.1.1` | 97 | ⭐ 1 |
 | [**Laravel Scanner Guard**](https://github.com/jeffersongoncalves/laravel-scanner-guard) | `2.24.0` | 3.7K | ⭐ 9 |
 | [**Laravel Scanner Guard Apache**](https://github.com/jeffersongoncalves/laravel-scanner-guard-apache) | `1.0.1` | 2 | ⭐ 1 |
@@ -218,7 +218,7 @@
 | [**Laravel SSO Server**](https://github.com/jeffersongoncalves/laravel-sso-server) | `1.1.2` | 292 | ⭐ 1 |
 | [**Laravel Ssrf Guard**](https://github.com/jeffersongoncalves/laravel-ssrf-guard) | `v1.2.0` | 2.5K | ⭐ 2 |
 | [**Laravel Teams**](https://github.com/jeffersongoncalves/laravel-teams) | `2.0.1` | 1K | ⭐ 1 |
-| [**Laravel User**](https://github.com/jeffersongoncalves/laravel-user) | `1.0.2` | 10.3K | ⭐ 1 |
+| [**Laravel User**](https://github.com/jeffersongoncalves/laravel-user) | `1.0.2` | 10.4K | ⭐ 1 |
 | [**Laravel Visitor Fingerprint**](https://github.com/jeffersongoncalves/laravel-visitor-fingerprint) | `1.1.0` | 6.6K | ⭐ 7 |
 | [**Laravel Webhook Signatures**](https://github.com/jeffersongoncalves/laravel-webhook-signatures) | `1.1.0` | 12.6K | ⭐ 1 |
 
@@ -245,7 +245,7 @@
 | [**Laravel Knowledge Base**](https://github.com/jeffersongoncalves/laravel-knowledge-base) | `v2.2.0` | 1.3K | ⭐ 5 |
 | [**Laravel Service Desk**](https://github.com/jeffersongoncalves/laravel-service-desk) | `v1.4.0` | 3.2K | ⭐ 9 |
 | [**Laravel Tawk.to**](https://github.com/jeffersongoncalves/laravel-tawk-to) | `1.2.0` | 66 | ⭐ 1 |
-| [**Laravel WhatsApp Widget**](https://github.com/jeffersongoncalves/laravel-whatsapp-widget) | `v2.2.1` | 4.2K | ⭐ 9 |
+| [**Laravel WhatsApp Widget**](https://github.com/jeffersongoncalves/laravel-whatsapp-widget) | `v2.2.1` | 4.3K | ⭐ 9 |
 
 ## 📝 Content & Localization
 
@@ -288,19 +288,19 @@
 
 | Package | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**Flysystem Google Drive**](https://github.com/jeffersongoncalves/flysystem-google-drive) | `1.0.0` | 3.7K | ⭐ 2 |
+| [**Flysystem Google Drive**](https://github.com/jeffersongoncalves/flysystem-google-drive) | `1.0.0` | 3.8K | ⭐ 2 |
 | [**Laravel Centrifugo**](https://github.com/jeffersongoncalves/laravel-centrifugo) | `1.0.1` | 656 | ⭐ 4 |
 | [**Laravel Discord Logger**](https://github.com/jeffersongoncalves/laravel-discord-logger) | `v2.2.1` | 8.6K | ⭐ 3 |
 | [**Laravel Image Cache**](https://github.com/jeffersongoncalves/laravel-image-cache) | `1.4.0` | 2.1K | ⭐ 1 |
 | [**Laravel Page Cache**](https://github.com/jeffersongoncalves/laravel-page-cache) | `v1.5.0` | 2.3K | ⭐ 1 |
-| [**Laravel Queue Consumer**](https://github.com/jeffersongoncalves/laravel-queue-consumer) | `1.2.0` | 752 | ⭐ 2 |
+| [**Laravel Queue Consumer**](https://github.com/jeffersongoncalves/laravel-queue-consumer) | `1.2.0` | 754 | ⭐ 2 |
 | [**Laravel Queue Management**](https://github.com/jeffersongoncalves/laravel-queue-management) | `1.0.1` | 320 | ⭐ 3 |
 | [**Laravel Queue Worker**](https://github.com/jeffersongoncalves/laravel-queue-worker) | `1.3.0` | 25 | ⭐ 1 |
 | [**Laravel Satis**](https://github.com/jeffersongoncalves/laravel-satis) | `v2.1.4` | 1.4K | ⭐ 4 |
 | [**Laravel Settings Discord Logger**](https://github.com/jeffersongoncalves/laravel-settings-discord-logger) | `1.0.0` | 55 | ⭐ 1 |
 | [**Laravel Telegram Logger**](https://github.com/jeffersongoncalves/laravel-telegram-logger) | `1.0.0` | 337 | ⭐ 1 |
 | [**Livewire Horizon**](https://github.com/jeffersongoncalves/livewire-horizon) | `2.3.0` | 386 | ⭐ 1 |
-| [**Livewire Logs**](https://github.com/jeffersongoncalves/livewire-logs) | `2.1.0` | 378 | ⭐ 1 |
+| [**Livewire Logs**](https://github.com/jeffersongoncalves/livewire-logs) | `2.1.0` | 380 | ⭐ 1 |
 
 ## 🧰 Developer Tools & Utilities
 
@@ -310,13 +310,13 @@
 | [**Laravel Fake Cartoons**](https://github.com/jeffersongoncalves/laravel-fake-cartoons) | `2.0.0` | 2 | ⭐ 6 |
 | [**Laravel Favicon**](https://github.com/jeffersongoncalves/laravel-favicon) | `1.0.0` | 10.7K | ⭐ 2 |
 | [**Laravel Favicon Proxy**](https://github.com/jeffersongoncalves/laravel-favicon-proxy) | `v1.0.1` | 2.2K | ⭐ 1 |
-| [**Laravel Livewire Wizard**](https://github.com/jeffersongoncalves/laravel-livewire-wizard) | `1.1.1` | 974 | ⭐ 1 |
+| [**Laravel Livewire Wizard**](https://github.com/jeffersongoncalves/laravel-livewire-wizard) | `1.1.1` | 976 | ⭐ 1 |
 | [**Laravel Pwa Favicon**](https://github.com/jeffersongoncalves/laravel-pwa-favicon) | `v2.0.0` | 11.7K | ⭐ 3 |
 | [**Laravel Pwa Service Worker**](https://github.com/jeffersongoncalves/laravel-pwa-service-worker) | `v1.1.1` | 2.3K | ⭐ 1 |
 | [**Laravel Report Url**](https://github.com/jeffersongoncalves/laravel-report-url) | `1.0.0` | 1 | ⭐ 1 |
 | [**Laravel Saved Filter**](https://github.com/jeffersongoncalves/laravel-saved-filter) | `1.10.0` | 2K | ⭐ 1 |
 | [**Laravel Short URL**](https://github.com/jeffersongoncalves/laravel-short-url) | `5.3.0` | 1.1K | ⭐ 5 |
-| [**Pest Plugin Database Migrations**](https://github.com/jeffersongoncalves/pest-plugin-database-migrations) | `1.0.1` | 7K | ⭐ 2 |
+| [**Pest Plugin Database Migrations**](https://github.com/jeffersongoncalves/pest-plugin-database-migrations) | `1.0.1` | 7K | ⭐ 3 |
 | [**Pest Plugin MySQL Compat**](https://github.com/jeffersongoncalves/pest-plugin-mysql-compat) | `1.0.0` | 2 | ⭐ 1 |
 
 ---
