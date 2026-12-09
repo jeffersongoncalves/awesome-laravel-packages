@@ -220,7 +220,7 @@
 | [**Laravel Teams**](https://github.com/jeffersongoncalves/laravel-teams) | `2.0.1` | 1K | ⭐ 1 |
 | [**Laravel User**](https://github.com/jeffersongoncalves/laravel-user) | `1.0.2` | 10.5K | ⭐ 1 |
 | [**Laravel Visitor Fingerprint**](https://github.com/jeffersongoncalves/laravel-visitor-fingerprint) | `1.1.0` | 6.6K | ⭐ 7 |
-| [**Laravel Webhook Signatures**](https://github.com/jeffersongoncalves/laravel-webhook-signatures) | `1.1.0` | 12.6K | ⭐ 1 |
+| [**Laravel Webhook Signatures**](https://github.com/jeffersongoncalves/laravel-webhook-signatures) | `1.1.0` | 12.7K | ⭐ 1 |
 
 ## 💳 Payments, Commerce & Affiliates
 
@@ -298,7 +298,7 @@
 | [**Laravel Queue Worker**](https://github.com/jeffersongoncalves/laravel-queue-worker) | `1.3.0` | 25 | ⭐ 1 |
 | [**Laravel Satis**](https://github.com/jeffersongoncalves/laravel-satis) | `v2.1.4` | 1.4K | ⭐ 4 |
 | [**Laravel Settings Discord Logger**](https://github.com/jeffersongoncalves/laravel-settings-discord-logger) | `1.0.0` | 55 | ⭐ 1 |
-| [**Laravel Telegram Logger**](https://github.com/jeffersongoncalves/laravel-telegram-logger) | `1.0.0` | 337 | ⭐ 1 |
+| [**Laravel Telegram Logger**](https://github.com/jeffersongoncalves/laravel-telegram-logger) | `1.0.0` | 338 | ⭐ 1 |
 | [**Livewire Horizon**](https://github.com/jeffersongoncalves/livewire-horizon) | `2.3.0` | 386 | ⭐ 1 |
 | [**Livewire Logs**](https://github.com/jeffersongoncalves/livewire-logs) | `2.1.0` | 391 | ⭐ 1 |
 
