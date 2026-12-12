@@ -273,7 +273,7 @@
 | [**Laravel Github Client**](https://github.com/jeffersongoncalves/laravel-github-client) | `v1.2.0` | 2.3K | ⭐ 1 |
 | [**Laravel Github Contributions**](https://github.com/jeffersongoncalves/laravel-github-contributions) | `v1.1.1` | 2.3K | ⭐ 1 |
 | [**Laravel Github Readme**](https://github.com/jeffersongoncalves/laravel-github-readme) | `v2.1.4` | 2.3K | ⭐ 1 |
-| [**Laravel Github Stats**](https://github.com/jeffersongoncalves/laravel-github-stats) | `v1.6.0` | 251 | ⭐ 3 |
+| [**Laravel Github Stats**](https://github.com/jeffersongoncalves/laravel-github-stats) | `v1.6.0` | 252 | ⭐ 3 |
 | [**Laravel Livestorm**](https://github.com/jeffersongoncalves/laravel-livestorm) | `1.0.0` | 2 | ⭐ 1 |
 | [**Laravel npm Readme**](https://github.com/jeffersongoncalves/laravel-npm-readme) | `v1.0.1` | 2.2K | ⭐ 1 |
 | [**Laravel SavvyCal**](https://github.com/jeffersongoncalves/laravel-savvycal) | `1.0.0` | 1 | ⭐ 1 |
@@ -289,7 +289,7 @@
 | Package | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
 | [**Flysystem Google Drive**](https://github.com/jeffersongoncalves/flysystem-google-drive) | `1.0.0` | 4.1K | ⭐ 2 |
-| [**Laravel Centrifugo**](https://github.com/jeffersongoncalves/laravel-centrifugo) | `1.0.1` | 669 | ⭐ 4 |
+| [**Laravel Centrifugo**](https://github.com/jeffersongoncalves/laravel-centrifugo) | `1.0.1` | 670 | ⭐ 4 |
 | [**Laravel Discord Logger**](https://github.com/jeffersongoncalves/laravel-discord-logger) | `v2.2.1` | 8.9K | ⭐ 3 |
 | [**Laravel Image Cache**](https://github.com/jeffersongoncalves/laravel-image-cache) | `1.4.0` | 2.1K | ⭐ 1 |
 | [**Laravel Page Cache**](https://github.com/jeffersongoncalves/laravel-page-cache) | `v1.5.0` | 2.3K | ⭐ 1 |
@@ -321,4 +321,4 @@
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-11. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-12. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
