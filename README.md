@@ -160,10 +160,10 @@
 
 | Package | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel US Privacy**](https://github.com/jeffersongoncalves/laravel-us-privacy) | `2.0.0` | 604 | ⭐ 1 |
+| [**Laravel US Privacy**](https://github.com/jeffersongoncalves/laravel-us-privacy) | `2.0.0` | 606 | ⭐ 1 |
 | [**Laravel US Privacy Assessments**](https://github.com/jeffersongoncalves/laravel-us-privacy-assessments) | `1.1.0` | 315 | ⭐ 2 |
 | [**Laravel US Privacy Minors**](https://github.com/jeffersongoncalves/laravel-us-privacy-minors) | `1.1.0` | 313 | ⭐ 1 |
-| [**Laravel US Privacy Notices**](https://github.com/jeffersongoncalves/laravel-us-privacy-notices) | `1.1.0` | 372 | ⭐ 1 |
+| [**Laravel US Privacy Notices**](https://github.com/jeffersongoncalves/laravel-us-privacy-notices) | `1.1.0` | 374 | ⭐ 1 |
 | [**Laravel US Privacy Opt-Out**](https://github.com/jeffersongoncalves/laravel-us-privacy-opt-out) | `1.1.0` | 323 | ⭐ 2 |
 | [**Laravel US Privacy Requests**](https://github.com/jeffersongoncalves/laravel-us-privacy-requests) | `1.1.0` | 338 | ⭐ 1 |
 | [**Laravel US Privacy Vendors**](https://github.com/jeffersongoncalves/laravel-us-privacy-vendors) | `1.0.0` | 311 | ⭐ 1 |
@@ -199,7 +199,7 @@
 |:--|:--:|:--:|:--:|
 | [**Laravel Admin**](https://github.com/jeffersongoncalves/laravel-admin) | `1.0.2` | 10.1K | ⭐ 1 |
 | [**Laravel Html Sanitizer**](https://github.com/jeffersongoncalves/laravel-html-sanitizer) | `v1.3.0` | 2.3K | ⭐ 1 |
-| [**Laravel IP Reputation**](https://github.com/jeffersongoncalves/laravel-ip-reputation) | `1.2.0` | 389 | ⭐ 1 |
+| [**Laravel IP Reputation**](https://github.com/jeffersongoncalves/laravel-ip-reputation) | `1.2.0` | 392 | ⭐ 1 |
 | [**Laravel OIDC**](https://github.com/jeffersongoncalves/laravel-oidc) | `v1.3.1` | 2.5K | ⭐ 3 |
 | [**Laravel SAML2**](https://github.com/jeffersongoncalves/laravel-saml2) | `v1.1.1` | 98 | ⭐ 1 |
 | [**Laravel Scanner Guard**](https://github.com/jeffersongoncalves/laravel-scanner-guard) | `2.24.0` | 3.7K | ⭐ 9 |
