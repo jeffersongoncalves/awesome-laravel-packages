@@ -32,31 +32,31 @@
 |:--|:--:|:--:|:--:|
 | [**Laravel Adobe Analytics**](https://github.com/jeffersongoncalves/laravel-adobe-analytics) | `1.0.0` | 1 | ⭐ 1 |
 | [**Laravel Amplitude**](https://github.com/jeffersongoncalves/laravel-amplitude) | `1.2.0` | 74 | ⭐ 1 |
-| [**Laravel Clarity**](https://github.com/jeffersongoncalves/laravel-clarity) | `1.2.0` | 67 | ⭐ 1 |
+| [**Laravel Clarity**](https://github.com/jeffersongoncalves/laravel-clarity) | `1.2.0` | 70 | ⭐ 1 |
 | [**Laravel Cloudflare Web Analytics**](https://github.com/jeffersongoncalves/laravel-cloudflare-web-analytics) | `1.2.0` | 75 | ⭐ 1 |
 | [**Laravel Fathom**](https://github.com/jeffersongoncalves/laravel-fathom) | `4.2.0` | 1.2K | ⭐ 2 |
 | [**Laravel GA4**](https://github.com/jeffersongoncalves/laravel-ga4) | `v1.0.0` | 13 | ⭐ 1 |
 | [**Laravel GoatCounter**](https://github.com/jeffersongoncalves/laravel-goatcounter) | `1.2.0` | 75 | ⭐ 1 |
 | [**Laravel Gtag**](https://github.com/jeffersongoncalves/laravel-gtag) | `3.2.0` | 4.7K | ⭐ 2 |
-| [**Laravel Gtm**](https://github.com/jeffersongoncalves/laravel-gtm) | `3.2.0` | 11.8K | ⭐ 4 |
+| [**Laravel Gtm**](https://github.com/jeffersongoncalves/laravel-gtm) | `3.2.0` | 12K | ⭐ 4 |
 | [**Laravel Hotjar**](https://github.com/jeffersongoncalves/laravel-hotjar) | `1.2.0` | 76 | ⭐ 1 |
 | [**Laravel Matomo**](https://github.com/jeffersongoncalves/laravel-matomo) | `3.2.0` | 1.1K | ⭐ 4 |
 | [**Laravel Metrics Fathom**](https://github.com/jeffersongoncalves/laravel-metrics-fathom) | `v1.1.2` | 211 | ⭐ 2 |
-| [**Laravel Metrics GA4**](https://github.com/jeffersongoncalves/laravel-metrics-ga4) | `1.0.0` | 126 | ⭐ 1 |
+| [**Laravel Metrics GA4**](https://github.com/jeffersongoncalves/laravel-metrics-ga4) | `1.0.0` | 130 | ⭐ 1 |
 | [**Laravel Metrics Matomo**](https://github.com/jeffersongoncalves/laravel-metrics-matomo) | `v1.1.2` | 185 | ⭐ 4 |
-| [**Laravel Metrics Plausible**](https://github.com/jeffersongoncalves/laravel-metrics-plausible) | `v1.0.0` | 75 | ⭐ 1 |
-| [**Laravel Metrics PostHog**](https://github.com/jeffersongoncalves/laravel-metrics-posthog) | `1.0.0` | 65 | ⭐ 1 |
+| [**Laravel Metrics Plausible**](https://github.com/jeffersongoncalves/laravel-metrics-plausible) | `v1.0.0` | 78 | ⭐ 1 |
+| [**Laravel Metrics PostHog**](https://github.com/jeffersongoncalves/laravel-metrics-posthog) | `1.0.0` | 68 | ⭐ 1 |
 | [**Laravel Mixpanel**](https://github.com/jeffersongoncalves/laravel-mixpanel) | `2.2.0` | 189 | ⭐ 1 |
 | [**Laravel Mixpanel API**](https://github.com/jeffersongoncalves/laravel-mixpanel-api) | `1.0.0` | 0 | ⭐ 1 |
 | [**Laravel Optimizely**](https://github.com/jeffersongoncalves/laravel-optimizely) | `1.0.0` | 1 | ⭐ 1 |
-| [**Laravel Page Visits**](https://github.com/jeffersongoncalves/laravel-page-visits) | `1.9.1` | 3.6K | ⭐ 7 |
+| [**Laravel Page Visits**](https://github.com/jeffersongoncalves/laravel-page-visits) | `1.9.1` | 3.7K | ⭐ 7 |
 | [**Laravel Pirsch**](https://github.com/jeffersongoncalves/laravel-pirsch) | `1.2.0` | 74 | ⭐ 1 |
 | [**Laravel Pixel**](https://github.com/jeffersongoncalves/laravel-pixel) | `3.2.0` | 2.9K | ⭐ 4 |
 | [**Laravel Plausible**](https://github.com/jeffersongoncalves/laravel-plausible) | `3.3.0` | 319 | ⭐ 2 |
 | [**Laravel PostHog**](https://github.com/jeffersongoncalves/laravel-posthog) | `1.0.0` | 6 | ⭐ 1 |
 | [**Laravel Segment**](https://github.com/jeffersongoncalves/laravel-segment) | `1.0.0` | 1 | ⭐ 1 |
 | [**Laravel Simple Analytics**](https://github.com/jeffersongoncalves/laravel-simple-analytics) | `1.2.0` | 75 | ⭐ 1 |
-| [**Laravel Umami**](https://github.com/jeffersongoncalves/laravel-umami) | `3.2.0` | 4.5K | ⭐ 5 |
+| [**Laravel Umami**](https://github.com/jeffersongoncalves/laravel-umami) | `3.2.0` | 4.6K | ⭐ 5 |
 
 ## 📣 Marketing, CRM & Email
 
@@ -108,100 +108,100 @@
 | Package | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
 | [**Laravel Cookie Consent**](https://github.com/jeffersongoncalves/laravel-cookie-consent) | `4.7.1` | 23.6K | ⭐ 7 |
-| [**Laravel Privacy**](https://github.com/jeffersongoncalves/laravel-privacy) | `1.0.0` | 2.3K | ⭐ 1 |
+| [**Laravel Privacy**](https://github.com/jeffersongoncalves/laravel-privacy) | `1.0.0` | 2.5K | ⭐ 1 |
 
 ## 🇧🇷 Privacy — LGPD (Brazil)
 
 | Package | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel LGPD**](https://github.com/jeffersongoncalves/laravel-lgpd) | `2.0.0` | 887 | ⭐ 1 |
-| [**Laravel LGPD Audit Log**](https://github.com/jeffersongoncalves/laravel-lgpd-audit-log) | `2.0.0` | 361 | ⭐ 1 |
-| [**Laravel LGPD Consent**](https://github.com/jeffersongoncalves/laravel-lgpd-consent) | `2.0.0` | 350 | ⭐ 1 |
-| [**Laravel LGPD DSAR**](https://github.com/jeffersongoncalves/laravel-lgpd-dsar) | `1.1.0` | 356 | ⭐ 1 |
-| [**Laravel LGPD Incidents**](https://github.com/jeffersongoncalves/laravel-lgpd-incidents) | `1.1.0` | 348 | ⭐ 1 |
-| [**Laravel LGPD Minors**](https://github.com/jeffersongoncalves/laravel-lgpd-minors) | `1.0.0` | 324 | ⭐ 1 |
-| [**Laravel LGPD Records**](https://github.com/jeffersongoncalves/laravel-lgpd-records) | `1.2.0` | 404 | ⭐ 1 |
-| [**Laravel LGPD Retention**](https://github.com/jeffersongoncalves/laravel-lgpd-retention) | `2.0.0` | 355 | ⭐ 1 |
-| [**Laravel LGPD RIPD**](https://github.com/jeffersongoncalves/laravel-lgpd-ripd) | `1.1.0` | 328 | ⭐ 1 |
-| [**Laravel LGPD Takedown**](https://github.com/jeffersongoncalves/laravel-lgpd-takedown) | `1.0.0` | 321 | ⭐ 1 |
-| [**Laravel LGPD Vendors**](https://github.com/jeffersongoncalves/laravel-lgpd-vendors) | `1.0.0` | 323 | ⭐ 1 |
+| [**Laravel LGPD**](https://github.com/jeffersongoncalves/laravel-lgpd) | `2.0.0` | 905 | ⭐ 1 |
+| [**Laravel LGPD Audit Log**](https://github.com/jeffersongoncalves/laravel-lgpd-audit-log) | `2.0.0` | 379 | ⭐ 1 |
+| [**Laravel LGPD Consent**](https://github.com/jeffersongoncalves/laravel-lgpd-consent) | `2.0.0` | 368 | ⭐ 1 |
+| [**Laravel LGPD DSAR**](https://github.com/jeffersongoncalves/laravel-lgpd-dsar) | `1.1.0` | 374 | ⭐ 1 |
+| [**Laravel LGPD Incidents**](https://github.com/jeffersongoncalves/laravel-lgpd-incidents) | `1.1.0` | 366 | ⭐ 1 |
+| [**Laravel LGPD Minors**](https://github.com/jeffersongoncalves/laravel-lgpd-minors) | `1.0.0` | 342 | ⭐ 1 |
+| [**Laravel LGPD Records**](https://github.com/jeffersongoncalves/laravel-lgpd-records) | `1.2.0` | 422 | ⭐ 1 |
+| [**Laravel LGPD Retention**](https://github.com/jeffersongoncalves/laravel-lgpd-retention) | `2.0.0` | 373 | ⭐ 1 |
+| [**Laravel LGPD RIPD**](https://github.com/jeffersongoncalves/laravel-lgpd-ripd) | `1.1.0` | 346 | ⭐ 1 |
+| [**Laravel LGPD Takedown**](https://github.com/jeffersongoncalves/laravel-lgpd-takedown) | `1.0.0` | 339 | ⭐ 1 |
+| [**Laravel LGPD Vendors**](https://github.com/jeffersongoncalves/laravel-lgpd-vendors) | `1.0.0` | 341 | ⭐ 1 |
 
 ## 🇪🇺 Privacy — GDPR (EU)
 
 | Package | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel GDPR**](https://github.com/jeffersongoncalves/laravel-gdpr) | `2.0.0` | 854 | ⭐ 2 |
-| [**Laravel GDPR Audit Log**](https://github.com/jeffersongoncalves/laravel-gdpr-audit-log) | `2.0.0` | 355 | ⭐ 1 |
-| [**Laravel GDPR Breaches**](https://github.com/jeffersongoncalves/laravel-gdpr-breaches) | `1.0.0` | 340 | ⭐ 2 |
-| [**Laravel GDPR Children**](https://github.com/jeffersongoncalves/laravel-gdpr-children) | `1.0.0` | 339 | ⭐ 2 |
-| [**Laravel GDPR Consent**](https://github.com/jeffersongoncalves/laravel-gdpr-consent) | `2.0.0` | 354 | ⭐ 1 |
-| [**Laravel GDPR DPIA**](https://github.com/jeffersongoncalves/laravel-gdpr-dpia) | `1.1.0` | 345 | ⭐ 1 |
-| [**Laravel GDPR DSAR**](https://github.com/jeffersongoncalves/laravel-gdpr-dsar) | `1.1.0` | 360 | ⭐ 2 |
-| [**Laravel GDPR Records**](https://github.com/jeffersongoncalves/laravel-gdpr-records) | `1.1.0` | 418 | ⭐ 1 |
-| [**Laravel GDPR Retention**](https://github.com/jeffersongoncalves/laravel-gdpr-retention) | `2.0.0` | 357 | ⭐ 1 |
-| [**Laravel GDPR Vendors**](https://github.com/jeffersongoncalves/laravel-gdpr-vendors) | `1.0.0` | 341 | ⭐ 1 |
+| [**Laravel GDPR**](https://github.com/jeffersongoncalves/laravel-gdpr) | `2.0.0` | 875 | ⭐ 2 |
+| [**Laravel GDPR Audit Log**](https://github.com/jeffersongoncalves/laravel-gdpr-audit-log) | `2.0.0` | 376 | ⭐ 1 |
+| [**Laravel GDPR Breaches**](https://github.com/jeffersongoncalves/laravel-gdpr-breaches) | `1.0.0` | 361 | ⭐ 2 |
+| [**Laravel GDPR Children**](https://github.com/jeffersongoncalves/laravel-gdpr-children) | `1.0.0` | 360 | ⭐ 2 |
+| [**Laravel GDPR Consent**](https://github.com/jeffersongoncalves/laravel-gdpr-consent) | `2.0.0` | 375 | ⭐ 1 |
+| [**Laravel GDPR DPIA**](https://github.com/jeffersongoncalves/laravel-gdpr-dpia) | `1.1.0` | 366 | ⭐ 1 |
+| [**Laravel GDPR DSAR**](https://github.com/jeffersongoncalves/laravel-gdpr-dsar) | `1.1.0` | 381 | ⭐ 2 |
+| [**Laravel GDPR Records**](https://github.com/jeffersongoncalves/laravel-gdpr-records) | `1.1.0` | 439 | ⭐ 1 |
+| [**Laravel GDPR Retention**](https://github.com/jeffersongoncalves/laravel-gdpr-retention) | `2.0.0` | 378 | ⭐ 1 |
+| [**Laravel GDPR Vendors**](https://github.com/jeffersongoncalves/laravel-gdpr-vendors) | `1.0.0` | 362 | ⭐ 1 |
 
 ## 🇺🇸 Privacy — CCPA (California)
 
 | Package | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel CCPA**](https://github.com/jeffersongoncalves/laravel-ccpa) | `2.0.0` | 759 | ⭐ 1 |
-| [**Laravel CCPA Audit Log**](https://github.com/jeffersongoncalves/laravel-ccpa-audit-log) | `2.0.0` | 325 | ⭐ 1 |
-| [**Laravel CCPA Breaches**](https://github.com/jeffersongoncalves/laravel-ccpa-breaches) | `1.0.0` | 312 | ⭐ 1 |
-| [**Laravel CCPA Minors**](https://github.com/jeffersongoncalves/laravel-ccpa-minors) | `1.0.0` | 311 | ⭐ 1 |
-| [**Laravel CCPA Notices**](https://github.com/jeffersongoncalves/laravel-ccpa-notices) | `1.1.0` | 385 | ⭐ 2 |
-| [**Laravel CCPA Opt-Out**](https://github.com/jeffersongoncalves/laravel-ccpa-opt-out) | `1.1.0` | 315 | ⭐ 1 |
-| [**Laravel CCPA Requests**](https://github.com/jeffersongoncalves/laravel-ccpa-requests) | `1.1.0` | 329 | ⭐ 1 |
-| [**Laravel CCPA Retention**](https://github.com/jeffersongoncalves/laravel-ccpa-retention) | `2.0.0` | 327 | ⭐ 1 |
-| [**Laravel CCPA Risk Assessments**](https://github.com/jeffersongoncalves/laravel-ccpa-risk-assessments) | `1.1.0` | 311 | ⭐ 1 |
-| [**Laravel CCPA Vendors**](https://github.com/jeffersongoncalves/laravel-ccpa-vendors) | `1.0.0` | 306 | ⭐ 1 |
+| [**Laravel CCPA**](https://github.com/jeffersongoncalves/laravel-ccpa) | `2.0.0` | 768 | ⭐ 1 |
+| [**Laravel CCPA Audit Log**](https://github.com/jeffersongoncalves/laravel-ccpa-audit-log) | `2.0.0` | 334 | ⭐ 1 |
+| [**Laravel CCPA Breaches**](https://github.com/jeffersongoncalves/laravel-ccpa-breaches) | `1.0.0` | 321 | ⭐ 1 |
+| [**Laravel CCPA Minors**](https://github.com/jeffersongoncalves/laravel-ccpa-minors) | `1.0.0` | 320 | ⭐ 1 |
+| [**Laravel CCPA Notices**](https://github.com/jeffersongoncalves/laravel-ccpa-notices) | `1.1.0` | 394 | ⭐ 2 |
+| [**Laravel CCPA Opt-Out**](https://github.com/jeffersongoncalves/laravel-ccpa-opt-out) | `1.1.0` | 324 | ⭐ 1 |
+| [**Laravel CCPA Requests**](https://github.com/jeffersongoncalves/laravel-ccpa-requests) | `1.1.0` | 338 | ⭐ 1 |
+| [**Laravel CCPA Retention**](https://github.com/jeffersongoncalves/laravel-ccpa-retention) | `2.0.0` | 336 | ⭐ 1 |
+| [**Laravel CCPA Risk Assessments**](https://github.com/jeffersongoncalves/laravel-ccpa-risk-assessments) | `1.1.0` | 320 | ⭐ 1 |
+| [**Laravel CCPA Vendors**](https://github.com/jeffersongoncalves/laravel-ccpa-vendors) | `1.0.0` | 315 | ⭐ 1 |
 
 ## 🇺🇸 Privacy — US state laws
 
 | Package | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel US Privacy**](https://github.com/jeffersongoncalves/laravel-us-privacy) | `2.0.0` | 670 | ⭐ 1 |
-| [**Laravel US Privacy Assessments**](https://github.com/jeffersongoncalves/laravel-us-privacy-assessments) | `1.1.0` | 325 | ⭐ 2 |
-| [**Laravel US Privacy Minors**](https://github.com/jeffersongoncalves/laravel-us-privacy-minors) | `1.1.0` | 323 | ⭐ 1 |
-| [**Laravel US Privacy Notices**](https://github.com/jeffersongoncalves/laravel-us-privacy-notices) | `1.1.0` | 392 | ⭐ 1 |
-| [**Laravel US Privacy Opt-Out**](https://github.com/jeffersongoncalves/laravel-us-privacy-opt-out) | `1.1.0` | 333 | ⭐ 2 |
-| [**Laravel US Privacy Requests**](https://github.com/jeffersongoncalves/laravel-us-privacy-requests) | `1.1.0` | 348 | ⭐ 1 |
-| [**Laravel US Privacy Vendors**](https://github.com/jeffersongoncalves/laravel-us-privacy-vendors) | `1.0.0` | 321 | ⭐ 1 |
+| [**Laravel US Privacy**](https://github.com/jeffersongoncalves/laravel-us-privacy) | `2.0.0` | 706 | ⭐ 1 |
+| [**Laravel US Privacy Assessments**](https://github.com/jeffersongoncalves/laravel-us-privacy-assessments) | `1.1.0` | 346 | ⭐ 2 |
+| [**Laravel US Privacy Minors**](https://github.com/jeffersongoncalves/laravel-us-privacy-minors) | `1.1.0` | 344 | ⭐ 1 |
+| [**Laravel US Privacy Notices**](https://github.com/jeffersongoncalves/laravel-us-privacy-notices) | `1.1.0` | 414 | ⭐ 1 |
+| [**Laravel US Privacy Opt-Out**](https://github.com/jeffersongoncalves/laravel-us-privacy-opt-out) | `1.1.0` | 354 | ⭐ 2 |
+| [**Laravel US Privacy Requests**](https://github.com/jeffersongoncalves/laravel-us-privacy-requests) | `1.1.0` | 369 | ⭐ 1 |
+| [**Laravel US Privacy Vendors**](https://github.com/jeffersongoncalves/laravel-us-privacy-vendors) | `1.0.0` | 342 | ⭐ 1 |
 
 ## ⚜️ Privacy — Quebec Law 25
 
 | Package | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Quebec**](https://github.com/jeffersongoncalves/laravel-quebec) | `2.0.0` | 748 | ⭐ 1 |
-| [**Laravel Quebec Audit Log**](https://github.com/jeffersongoncalves/laravel-quebec-audit-log) | `2.0.0` | 332 | ⭐ 1 |
-| [**Laravel Quebec Consent**](https://github.com/jeffersongoncalves/laravel-quebec-consent) | `2.0.0` | 331 | ⭐ 1 |
-| [**Laravel Quebec Governance**](https://github.com/jeffersongoncalves/laravel-quebec-governance) | `1.1.0` | 383 | ⭐ 3 |
-| [**Laravel Quebec Incidents**](https://github.com/jeffersongoncalves/laravel-quebec-incidents) | `1.0.0` | 315 | ⭐ 3 |
-| [**Laravel Quebec Minors**](https://github.com/jeffersongoncalves/laravel-quebec-minors) | `1.0.0` | 315 | ⭐ 1 |
-| [**Laravel Quebec PIA**](https://github.com/jeffersongoncalves/laravel-quebec-pia) | `1.1.0` | 323 | ⭐ 2 |
-| [**Laravel Quebec Requests**](https://github.com/jeffersongoncalves/laravel-quebec-requests) | `1.1.0` | 337 | ⭐ 1 |
-| [**Laravel Quebec Retention**](https://github.com/jeffersongoncalves/laravel-quebec-retention) | `2.0.0` | 332 | ⭐ 1 |
-| [**Laravel Quebec Vendors**](https://github.com/jeffersongoncalves/laravel-quebec-vendors) | `1.0.0` | 315 | ⭐ 2 |
+| [**Laravel Quebec**](https://github.com/jeffersongoncalves/laravel-quebec) | `2.0.0` | 781 | ⭐ 1 |
+| [**Laravel Quebec Audit Log**](https://github.com/jeffersongoncalves/laravel-quebec-audit-log) | `2.0.0` | 350 | ⭐ 1 |
+| [**Laravel Quebec Consent**](https://github.com/jeffersongoncalves/laravel-quebec-consent) | `2.0.0` | 353 | ⭐ 1 |
+| [**Laravel Quebec Governance**](https://github.com/jeffersongoncalves/laravel-quebec-governance) | `1.1.0` | 404 | ⭐ 3 |
+| [**Laravel Quebec Incidents**](https://github.com/jeffersongoncalves/laravel-quebec-incidents) | `1.0.0` | 333 | ⭐ 3 |
+| [**Laravel Quebec Minors**](https://github.com/jeffersongoncalves/laravel-quebec-minors) | `1.0.0` | 333 | ⭐ 1 |
+| [**Laravel Quebec PIA**](https://github.com/jeffersongoncalves/laravel-quebec-pia) | `1.1.0` | 341 | ⭐ 2 |
+| [**Laravel Quebec Requests**](https://github.com/jeffersongoncalves/laravel-quebec-requests) | `1.1.0` | 358 | ⭐ 1 |
+| [**Laravel Quebec Retention**](https://github.com/jeffersongoncalves/laravel-quebec-retention) | `2.0.0` | 350 | ⭐ 1 |
+| [**Laravel Quebec Vendors**](https://github.com/jeffersongoncalves/laravel-quebec-vendors) | `1.0.0` | 333 | ⭐ 2 |
 
 ## 🇧🇷 Brazil
 
 | Package | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
 | [**Laravel Autentique**](https://github.com/jeffersongoncalves/laravel-autentique) | `1.1.0` | 69 | ⭐ 2 |
-| [**Laravel Brazil Holidays**](https://github.com/jeffersongoncalves/laravel-brazil-holidays) | `1.0.0` | 372 | ⭐ 1 |
+| [**Laravel Brazil Holidays**](https://github.com/jeffersongoncalves/laravel-brazil-holidays) | `1.0.0` | 390 | ⭐ 1 |
 | [**Laravel CEP**](https://github.com/jeffersongoncalves/laravel-cep) | `v2.0.1` | 7.4K | ⭐ 3 |
-| [**Laravel CNPJ**](https://github.com/jeffersongoncalves/laravel-cnpj) | `1.0.2` | 46 | ⭐ 1 |
+| [**Laravel CNPJ**](https://github.com/jeffersongoncalves/laravel-cnpj) | `1.0.2` | 49 | ⭐ 1 |
 | [**Laravel ZapSign**](https://github.com/jeffersongoncalves/laravel-zapsign) | `1.0.0` | 49 | ⭐ 1 |
 
 ## 🔐 Auth, SSO & Security
 
 | Package | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Admin**](https://github.com/jeffersongoncalves/laravel-admin) | `1.0.2` | 10.6K | ⭐ 1 |
+| [**Laravel Admin**](https://github.com/jeffersongoncalves/laravel-admin) | `1.0.2` | 10.7K | ⭐ 1 |
 | [**Laravel Html Sanitizer**](https://github.com/jeffersongoncalves/laravel-html-sanitizer) | `v1.3.0` | 2.4K | ⭐ 1 |
 | [**Laravel IP Reputation**](https://github.com/jeffersongoncalves/laravel-ip-reputation) | `1.2.0` | 406 | ⭐ 1 |
-| [**Laravel OIDC**](https://github.com/jeffersongoncalves/laravel-oidc) | `v1.3.1` | 2.5K | ⭐ 3 |
-| [**Laravel SAML2**](https://github.com/jeffersongoncalves/laravel-saml2) | `v1.1.1` | 98 | ⭐ 1 |
+| [**Laravel OIDC**](https://github.com/jeffersongoncalves/laravel-oidc) | `v1.3.1` | 2.6K | ⭐ 3 |
+| [**Laravel SAML2**](https://github.com/jeffersongoncalves/laravel-saml2) | `v1.1.1` | 101 | ⭐ 1 |
 | [**Laravel Scanner Guard**](https://github.com/jeffersongoncalves/laravel-scanner-guard) | `2.24.0` | 3.7K | ⭐ 9 |
 | [**Laravel Scanner Guard Apache**](https://github.com/jeffersongoncalves/laravel-scanner-guard-apache) | `1.0.1` | 2 | ⭐ 1 |
 | [**Laravel Scanner Guard AWS WAF**](https://github.com/jeffersongoncalves/laravel-scanner-guard-aws-waf) | `1.0.0` | 1 | ⭐ 1 |
@@ -211,15 +211,15 @@
 | [**Laravel Scanner Guard HAProxy**](https://github.com/jeffersongoncalves/laravel-scanner-guard-haproxy) | `1.0.0` | 1 | ⭐ 1 |
 | [**Laravel Scanner Guard nginx**](https://github.com/jeffersongoncalves/laravel-scanner-guard-nginx) | `1.0.1` | 537 | ⭐ 1 |
 | [**Laravel Scanner Guard Traefik**](https://github.com/jeffersongoncalves/laravel-scanner-guard-traefik) | `1.2.0` | 427 | ⭐ 1 |
-| [**Laravel Security Headers**](https://github.com/jeffersongoncalves/laravel-security-headers) | `v2.1.0` | 10.2K | ⭐ 2 |
+| [**Laravel Security Headers**](https://github.com/jeffersongoncalves/laravel-security-headers) | `v2.1.0` | 10.3K | ⭐ 2 |
 | [**Laravel Session Management**](https://github.com/jeffersongoncalves/laravel-session-management) | `1.0.0` | 275 | ⭐ 1 |
 | [**Laravel Socialite**](https://github.com/jeffersongoncalves/laravel-socialite) | `1.0.1` | 172 | ⭐ 1 |
 | [**Laravel SSO Client**](https://github.com/jeffersongoncalves/laravel-sso-client) | `1.1.1` | 267 | ⭐ 1 |
 | [**Laravel SSO Server**](https://github.com/jeffersongoncalves/laravel-sso-server) | `1.1.2` | 338 | ⭐ 1 |
 | [**Laravel Ssrf Guard**](https://github.com/jeffersongoncalves/laravel-ssrf-guard) | `v1.2.0` | 2.6K | ⭐ 2 |
 | [**Laravel Teams**](https://github.com/jeffersongoncalves/laravel-teams) | `2.0.1` | 1.1K | ⭐ 1 |
-| [**Laravel User**](https://github.com/jeffersongoncalves/laravel-user) | `1.0.2` | 11.2K | ⭐ 1 |
-| [**Laravel Visitor Fingerprint**](https://github.com/jeffersongoncalves/laravel-visitor-fingerprint) | `1.1.0` | 6.8K | ⭐ 7 |
+| [**Laravel User**](https://github.com/jeffersongoncalves/laravel-user) | `1.0.2` | 11.4K | ⭐ 1 |
+| [**Laravel Visitor Fingerprint**](https://github.com/jeffersongoncalves/laravel-visitor-fingerprint) | `1.1.0` | 6.9K | ⭐ 7 |
 | [**Laravel Webhook Signatures**](https://github.com/jeffersongoncalves/laravel-webhook-signatures) | `1.1.0` | 13.4K | ⭐ 1 |
 
 ## 💳 Payments, Commerce & Affiliates
@@ -253,7 +253,7 @@
 |:--|:--:|:--:|:--:|
 | [**Laravel Auto Translate**](https://github.com/jeffersongoncalves/laravel-auto-translate) | `1.1.2` | 1.1K | ⭐ 1 |
 | [**Laravel Benefit**](https://github.com/jeffersongoncalves/laravel-benefit) | `1.0.1` | 142 | ⭐ 1 |
-| [**Laravel CMS**](https://github.com/jeffersongoncalves/laravel-cms) | `1.0.2` | 225 | ⭐ 2 |
+| [**Laravel CMS**](https://github.com/jeffersongoncalves/laravel-cms) | `1.0.2` | 226 | ⭐ 2 |
 | [**Laravel FAQ**](https://github.com/jeffersongoncalves/laravel-faq) | `1.0.1` | 140 | ⭐ 1 |
 | [**Laravel How It Works**](https://github.com/jeffersongoncalves/laravel-how-it-works) | `1.0.1` | 127 | ⭐ 1 |
 | [**Laravel Locale Cookie**](https://github.com/jeffersongoncalves/laravel-locale-cookie) | `v1.5.0` | 2.3K | ⭐ 2 |
@@ -262,7 +262,7 @@
 | [**Laravel Open Hours**](https://github.com/jeffersongoncalves/laravel-open-hours) | `1.0.0` | 224 | ⭐ 1 |
 | [**Laravel Testimonial**](https://github.com/jeffersongoncalves/laravel-testimonial) | `1.0.1` | 124 | ⭐ 1 |
 | [**Laravel Topic Normalizer**](https://github.com/jeffersongoncalves/laravel-topic-normalizer) | `v1.1.0` | 2.3K | ⭐ 1 |
-| [**Laravel Translation Manager**](https://github.com/jeffersongoncalves/laravel-translation-manager) | `1.1.0` | 881 | ⭐ 1 |
+| [**Laravel Translation Manager**](https://github.com/jeffersongoncalves/laravel-translation-manager) | `1.1.0` | 889 | ⭐ 1 |
 
 ## 🔗 Integrations & Automation
 
@@ -279,7 +279,7 @@
 | [**Laravel SavvyCal**](https://github.com/jeffersongoncalves/laravel-savvycal) | `1.0.0` | 1 | ⭐ 1 |
 | [**Laravel Typeform**](https://github.com/jeffersongoncalves/laravel-typeform) | `1.0.0` | 2 | ⭐ 1 |
 | [**Laravel Webflow**](https://github.com/jeffersongoncalves/laravel-webflow) | `1.0.0` | 5 | ⭐ 2 |
-| [**Laravel Webhooks**](https://github.com/jeffersongoncalves/laravel-webhooks) | `1.0.2` | 224 | ⭐ 2 |
+| [**Laravel Webhooks**](https://github.com/jeffersongoncalves/laravel-webhooks) | `1.0.2` | 227 | ⭐ 2 |
 | [**Laravel Wistia**](https://github.com/jeffersongoncalves/laravel-wistia) | `1.0.0` | 1 | ⭐ 1 |
 | [**Laravel WordPress**](https://github.com/jeffersongoncalves/laravel-wordpress) | `1.0.0` | 5 | ⭐ 1 |
 | [**Laravel Zapier**](https://github.com/jeffersongoncalves/laravel-zapier) | `1.0.0` | 7 | ⭐ 2 |
@@ -288,35 +288,35 @@
 
 | Package | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**Flysystem Google Drive**](https://github.com/jeffersongoncalves/flysystem-google-drive) | `1.0.0` | 4.5K | ⭐ 2 |
+| [**Flysystem Google Drive**](https://github.com/jeffersongoncalves/flysystem-google-drive) | `1.0.0` | 4.6K | ⭐ 2 |
 | [**Laravel Centrifugo**](https://github.com/jeffersongoncalves/laravel-centrifugo) | `1.0.1` | 710 | ⭐ 4 |
-| [**Laravel Discord Logger**](https://github.com/jeffersongoncalves/laravel-discord-logger) | `v2.2.1` | 9.5K | ⭐ 3 |
+| [**Laravel Discord Logger**](https://github.com/jeffersongoncalves/laravel-discord-logger) | `v2.2.1` | 9.6K | ⭐ 3 |
 | [**Laravel Image Cache**](https://github.com/jeffersongoncalves/laravel-image-cache) | `1.4.0` | 2.1K | ⭐ 1 |
 | [**Laravel Page Cache**](https://github.com/jeffersongoncalves/laravel-page-cache) | `v1.5.0` | 2.4K | ⭐ 1 |
-| [**Laravel Queue Consumer**](https://github.com/jeffersongoncalves/laravel-queue-consumer) | `1.2.0` | 814 | ⭐ 2 |
-| [**Laravel Queue Management**](https://github.com/jeffersongoncalves/laravel-queue-management) | `1.0.1` | 371 | ⭐ 3 |
+| [**Laravel Queue Consumer**](https://github.com/jeffersongoncalves/laravel-queue-consumer) | `1.2.0` | 825 | ⭐ 2 |
+| [**Laravel Queue Management**](https://github.com/jeffersongoncalves/laravel-queue-management) | `1.0.1` | 376 | ⭐ 3 |
 | [**Laravel Queue Worker**](https://github.com/jeffersongoncalves/laravel-queue-worker) | `1.3.0` | 25 | ⭐ 1 |
 | [**Laravel Satis**](https://github.com/jeffersongoncalves/laravel-satis) | `v2.1.4` | 1.5K | ⭐ 5 |
-| [**Laravel Settings Discord Logger**](https://github.com/jeffersongoncalves/laravel-settings-discord-logger) | `1.0.0` | 64 | ⭐ 1 |
-| [**Laravel Telegram Logger**](https://github.com/jeffersongoncalves/laravel-telegram-logger) | `1.0.0` | 361 | ⭐ 1 |
+| [**Laravel Settings Discord Logger**](https://github.com/jeffersongoncalves/laravel-settings-discord-logger) | `1.0.0` | 67 | ⭐ 1 |
+| [**Laravel Telegram Logger**](https://github.com/jeffersongoncalves/laravel-telegram-logger) | `1.0.0` | 365 | ⭐ 1 |
 | [**Livewire Horizon**](https://github.com/jeffersongoncalves/livewire-horizon) | `2.3.0` | 386 | ⭐ 1 |
-| [**Livewire Logs**](https://github.com/jeffersongoncalves/livewire-logs) | `2.1.0` | 440 | ⭐ 1 |
+| [**Livewire Logs**](https://github.com/jeffersongoncalves/livewire-logs) | `2.1.0` | 452 | ⭐ 1 |
 
 ## 🧰 Developer Tools & Utilities
 
 | Package | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Created By**](https://github.com/jeffersongoncalves/laravel-created-by) | `v2.0.0` | 241 | ⭐ 3 |
+| [**Laravel Created By**](https://github.com/jeffersongoncalves/laravel-created-by) | `v2.0.0` | 242 | ⭐ 3 |
 | [**Laravel Fake Cartoons**](https://github.com/jeffersongoncalves/laravel-fake-cartoons) | `2.0.0` | 2 | ⭐ 6 |
-| [**Laravel Favicon**](https://github.com/jeffersongoncalves/laravel-favicon) | `1.0.0` | 11.6K | ⭐ 2 |
+| [**Laravel Favicon**](https://github.com/jeffersongoncalves/laravel-favicon) | `1.0.0` | 11.7K | ⭐ 2 |
 | [**Laravel Favicon Proxy**](https://github.com/jeffersongoncalves/laravel-favicon-proxy) | `v1.0.1` | 2.3K | ⭐ 1 |
 | [**Laravel Livewire Wizard**](https://github.com/jeffersongoncalves/laravel-livewire-wizard) | `1.1.1` | 1K | ⭐ 1 |
-| [**Laravel Pwa Favicon**](https://github.com/jeffersongoncalves/laravel-pwa-favicon) | `v2.0.0` | 12.6K | ⭐ 3 |
+| [**Laravel Pwa Favicon**](https://github.com/jeffersongoncalves/laravel-pwa-favicon) | `v2.0.0` | 12.7K | ⭐ 3 |
 | [**Laravel Pwa Service Worker**](https://github.com/jeffersongoncalves/laravel-pwa-service-worker) | `v1.1.1` | 2.4K | ⭐ 1 |
 | [**Laravel Report Url**](https://github.com/jeffersongoncalves/laravel-report-url) | `1.0.0` | 1 | ⭐ 1 |
 | [**Laravel Saved Filter**](https://github.com/jeffersongoncalves/laravel-saved-filter) | `1.10.0` | 2K | ⭐ 1 |
 | [**Laravel Short URL**](https://github.com/jeffersongoncalves/laravel-short-url) | `5.3.0` | 1.2K | ⭐ 5 |
-| [**Pest Plugin Database Migrations**](https://github.com/jeffersongoncalves/pest-plugin-database-migrations) | `1.0.1` | 7.8K | ⭐ 3 |
+| [**Pest Plugin Database Migrations**](https://github.com/jeffersongoncalves/pest-plugin-database-migrations) | `1.0.1` | 7.9K | ⭐ 3 |
 | [**Pest Plugin MySQL Compat**](https://github.com/jeffersongoncalves/pest-plugin-mysql-compat) | `1.0.0` | 2 | ⭐ 1 |
 
 ---
